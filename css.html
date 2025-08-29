@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="css.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">ePortfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav">
+                    <a class="nav-link active" href="index.html">FULLSTACK</a>
+                    <a class="nav-link" href="html.html">HTML</a>
+                    <a class="nav-link" href="css.html">CSS</a>
+                    <a class="nav-link" href="bootstrap.html">BOOTSTRAP</a>
+                    <a class="nav-link" href="javascript.html">JAVASCRIPT</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <h1> CSS </h1>
+    <p> CSS (Cascading Style Sheets) allows you to create great-looking web-pages. CSS describes how HTML elements are to be
+        displayed on screen, paper, or in other media. External stylesheets are stored in CSS files. CSS is a tool to separate content (HTML) from design.
+    </p>
+
+    <div class="form-container">
+        <h2>Register</h2>
+        <form id="form">
+            <div class="form-control">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter your name" />
+                <small>Error message</small>
+            </div>
+
+            <div class="form-control">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" />
+                <small>Error message</small>
+            </div>
+
+            <div class="age">
+                <label for="age">age <span id="ageValue">18</span></label>
+                <input type="range" id="age" placeholder="Enter your age" min="10" max="80" value="18" required>
+                <small>Error message</small>
+            </div>
+
+            <div class="form-fillup">
+                <label>Course</label>
+                <div class="radio-options">
+                    <label><input type="radio" name="course" value="Web Design" required> Web Design</label>
+                    <label><input type="radio" name="course" value="Python"> Python</label>
+                    <label><input type="radio" name="course" value="Motion Graphics"> Motion Graphics</label>
+                </div>
+            </div>
+
+            <div class="message">
+                <label for="message">message</label>
+                <textarea id="message" placeholder="Give your opinion"></textarea>
+            </div>
+
+            <div class="Terms-box">
+                <input type="checkbox" id="agree" onclick="toggleButton()">
+                <label for="agree">I agree to the terms and condition</label>
+            </div>
+
+            <button type="Submit">Submit</button>
+        </form> <!-- Correctly closing the form here -->
+    </div>
+
+      <!-- Footer Section -->
+    <footer class="text-center mt-5 py-4 bg-dark text-white shadow-sm">
+        <p>© 2025 My ePortfolio | Designed with Bootstrap</p>
+        <div class="mt-2">
+            <a href="https://www.viber.com/en/?utm_source=invite&utm_Medium=share&utm_campaign=msgtest" class="text-white me-2">Viber</a>
+            <a href="https://www.instagram.com/" class="text-white me-2">Instagram</a>
+            <a href="https://www.facebook.com/" class="text-white">Facebook</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

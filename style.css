@@ -1,0 +1,132 @@
+/* ====== General Styles ====== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* ====== Navbar ====== */
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0d6efd;
+}
+
+/* ====== Intro Section ====== */
+.intro-section {
+  background: linear-gradient(to right, #0d6efd, #6610f2);
+  color: white;
+  border-radius: 0 0 30px 30px;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.intro-section h1 {
+  font-size: 2.5rem;
+}
+
+.intro-section p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 1.1rem;
+}
+
+.fullstack-img {
+  max-width: 400px;
+  margin-top: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+
+/* ====== Buttons ====== */
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  border-radius: 30px;
+  padding: 8px 18px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #084298;
+}
+
+/* ====== Responsive Fixes ====== */
+@media (max-width: 992px) {
+  #services .row {
+    justify-content: center;
+  }
+  .card {
+    max-width: 45%; /* 2 per row on tablets */
+  }
+}
+
+@media (max-width: 576px) {
+  .card {
+    max-width: 100%; /* 1 per row on mobile */
+  }
+}
+
+/* ====== Services Row ====== */
+#services .row {
+  display: flex;
+  flex-wrap: nowrap; /* prevents wrapping */
+  justify-content: space-between; /* spreads cards evenly */
+  gap: 20px;
+  overflow-x: auto; /* allows horizontal scroll on small screens */
+  padding-bottom: 10px;
+}
+
+.card {
+  flex: 0 0 23%; /* each card takes ~23% of row */
+  min-width: 200px; /* ensures minimum size */
+  max-width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.card-title {
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  border-radius: 30px;
+  padding: 8px 18px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #084298;
+}
+

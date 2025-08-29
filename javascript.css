@@ -1,0 +1,123 @@
+/* General Page Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f7f9;
+    color: #333;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    color: #222;
+}
+
+p {
+    max-width: 800px;
+    margin: 10px auto;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Form Container */
+.form-container {
+    width: 400px;
+    background: #fff;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+/* Input Fields */
+.form-control,
+.age,
+.form-fillup,
+.message,
+.Terms-box {
+    margin-bottom: 15px;
+}
+
+.form-control label,
+.age label,
+.form-fillup label,
+.message label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Inputs and Textarea */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    border: 1px solid #4a90e2;
+    outline: none;
+}
+
+/* Range Slider */
+input[type="range"] {
+    width: 100%;
+    margin-top: 5px;
+}
+
+/* Radio Options */
+.radio-options label {
+    display: block;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* Terms Checkbox */
+.Terms-box {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* Error Message Styling */
+small {
+    color: red;
+    visibility: hidden;
+    font-size: 12px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #4a90e2;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #357ab7;
+}
+
+
